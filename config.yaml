@@ -1,0 +1,8 @@
+taille_fenetre: 10
+delai_silence: 30
+capteurs:
+  T01: {unite: "°C", bas: 10, haut: 30, delta: 5}
+  T02: {unite: "°C", bas: 10, haut: 30, delta: 5}
+  T03: {unite: "°C", bas: -10, haut: 30, delta: 5}
+  H01: {unite: "%", bas: 30, haut: 70, delta: 10}
+  H02: {unite: "%", bas: 30, haut: 70, delta: 10}
